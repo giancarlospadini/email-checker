@@ -1,0 +1,36 @@
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Storage directories
+storage/uploads/*
+storage/results/*
+storage/logs/*
+storage/cache/*
+
+# Keep directories but ignore contents
+!storage/uploads/.gitkeep
+!storage/results/.gitkeep
+!storage/logs/.gitkeep
+!storage/cache/.gitkeep
+
+# Composer
+/vendor/
+composer.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.log

@@ -1,0 +1,18 @@
+{
+    "name": "emailverifier/app",
+    "description": "Email Verification Service - Similar to ZeroBounce",
+    "type": "project",
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "EmailVerifier\\": "src/"
+        }
+    },
+    "scripts": {
+        "post-install-cmd": [
+            "@php -r \"copy('.env.example', '.env');\""
+        ]
+    }
+}
